@@ -1,0 +1,13 @@
+﻿{
+    "details":  {
+                    "lines":  null,
+                    "is_default":  null,
+                    "size":  null
+                },
+    "project_path":  "C:\\Users\\devpi\\.openclaw\\workspace\\landlordminder",
+    "timestamp":  "\/Date(1773291672048)\/",
+    "reason":  "No page.tsx found",
+    "phase":  "checkpoint",
+    "status":  "failed",
+    "progress":  0
+}
